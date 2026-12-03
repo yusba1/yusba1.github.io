@@ -2,8 +2,8 @@
 
 Personal homepage featuring selected research and projects.
 
-The desktop layout pairs a persistent personal profile with one continuous
-reading column. On smaller screens, the profile and content form a single column.
+The profile introduces the page, followed by illustrated publications, projects,
+and education in one reading column. The footer records the last content update.
 Each paper and project appears once.
 
 **Website: https://yusba1.github.io/**
@@ -31,7 +31,7 @@ The site uses plain HTML, CSS, and JavaScript without a build step.
 
 - `index.html` — page content
 - `styles.css` — responsive layout and visual styles
-- `script.js` — navigation and image viewer
+- `script.js` — research figure viewer
 - `assets/` — research figures, project images, and demo videos
 
 GitHub Pages can publish directly from the `main` branch, `/ (root)` folder. `.nojekyll` disables Jekyll processing.
