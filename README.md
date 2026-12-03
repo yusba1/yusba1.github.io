@@ -10,7 +10,7 @@ Each paper and project appears once.
 
 ## Contents
 
-- Three selected papers: one IJCAI-ECAI 2026 paper and two arXiv preprints
+- Four selected papers: AAAI 2027, IJCAI-ECAI 2026, and two arXiv preprints
 - George Interview: product demonstration and competition recognition
 - Wukong Guide (悟空伴行): offline obstacle detection and spoken guidance demo
 - Education and contact information
@@ -38,6 +38,7 @@ GitHub Pages can publish directly from the `main` branch, `/ (root)` folder. `.n
 
 ## Research and project links
 
+- [SCRec: Hierarchical Simplicial Modeling for Self-Supervised Recommendation](assets/screc.pdf)
 - [Dual-View Self-Supervised Pre-Training for Expert Finding](https://ijcai.org/proceedings/2026/359)
 - [Benchmark Leakage Trap: Can We Trust LLM-based Recommendation?](https://arxiv.org/abs/2602.13626)
 - [Rethinking Evidence Modeling: Context-Coupled Graph Learning for Multimodal Recommendation](https://arxiv.org/abs/2610.15523)
