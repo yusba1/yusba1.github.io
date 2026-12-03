@@ -27,11 +27,10 @@ Then visit `http://localhost:8765`.
 
 ## Editing
 
-The site uses plain HTML, CSS, and JavaScript without a build step.
+The site uses plain HTML and CSS without a build step.
 
 - `index.html` — page content
 - `styles.css` — responsive layout and visual styles
-- `script.js` — research figure viewer
 - `assets/` — research figures, project images, and demo videos
 
 GitHub Pages can publish directly from the `main` branch, `/ (root)` folder. `.nojekyll` disables Jekyll processing.
