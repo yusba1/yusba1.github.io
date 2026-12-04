@@ -46,22 +46,25 @@ img, video { display: block; max-width: 100%; }
   border-bottom: 2px solid transparent;
   color: var(--muted);
   font-size: 14px;
-  font-weight: 550;
+  font-weight: 400;
 }
 .site-header a:hover, .site-header a[aria-current] { color: var(--accent); border-bottom-color: var(--accent); }
 
 .profile {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: clamp(26px, 5vw, 64px);
-  padding-top: clamp(28px, 4vw, 46px);
+  grid-template-areas: "name portrait" "affiliation portrait" "bio portrait" "contact portrait";
+  column-gap: clamp(24px, 4vw, 48px);
+  padding-top: clamp(30px, 4vw, 46px);
 }
-.profile h1 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 1px 14px; font-size: clamp(32px, 4.5vw, 46px); line-height: 1.12; letter-spacing: -.045em; font-weight: 700; }
-.profile h1 span { color: var(--muted); font-size: .5em; font-weight: 400; letter-spacing: .05em; }
-.profile-copy > p { max-width: 70ch; margin: 13px 0 16px; line-height: 1.55; text-wrap: pretty; }
-.profile-copy strong { white-space: nowrap; }
+.profile h1 { grid-area: name; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 16px; font-size: clamp(32px, 4.2vw, 44px); line-height: 1.14; letter-spacing: -.035em; font-weight: 400; }
+.profile h1 span { color: var(--muted); font-size: .49em; letter-spacing: .06em; }
+.profile-affiliation { grid-area: affiliation; margin-top: 6px; color: var(--accent); font-size: 17px; line-height: 1.45; }
+.profile-affiliation span { white-space: nowrap; }
+.profile-bio { grid-area: bio; margin-top: 16px; line-height: 1.55; text-wrap: pretty; }
 .profile-photo {
+  grid-area: portrait;
+  align-self: center;
   width: 138px;
   aspect-ratio: 6 / 7;
   height: auto;
@@ -88,8 +91,8 @@ img, video { display: block; max-width: 100%; }
   white-space: nowrap;
 }
 .pill:hover, .pill[aria-expanded="true"] { background: #eaf0f8; border-color: #a7bbd4; }
-.profile-links { gap: 8px; }
-.contact { min-height: 32px; padding-inline: 12px; }
+.profile-links { grid-area: contact; gap: 8px; margin-top: 14px; }
+.contact { min-height: 32px; padding-inline: 12px; font-weight: 400; }
 .contact svg { flex: none; }
 
 .section { margin-top: clamp(28px, 3.6vw, 40px); }
@@ -187,12 +190,12 @@ img, video { display: block; max-width: 100%; }
   .shell { width: calc(100% - 32px); }
   .site-header nav { justify-content: space-between; gap: 4px; }
   .site-header a { min-height: 46px; font-size: 13px; }
-  .profile { grid-template-columns: minmax(0, 1fr) 80px; gap: 12px; padding-top: 22px; }
-  .profile-copy { display: contents; }
-  .profile-photo { grid-column: 2; grid-row: 1; width: 80px; }
-  .profile h1 { grid-column: 1; grid-row: 1; gap: 5px 9px; }
-  .profile-copy > p, .profile-links { grid-column: 1 / -1; margin: 0; }
-  .profile-copy > p { font-size: 15px; }
+  .profile { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name portrait" "affiliation affiliation" "bio bio" "contact contact"; column-gap: 12px; padding-top: 22px; }
+  .profile-photo { width: clamp(56px, 16vw, 78px); }
+  .profile h1 { align-self: center; gap: 4px 10px; font-size: clamp(26px, 7.8vw, 36px); }
+  .profile h1 span { font-size: 16px; }
+  .profile-affiliation { margin-top: 10px; font-size: 15px; }
+  .profile-bio { margin-top: 12px; font-size: 15px; }
   .profile-links { gap: 6px; }
   .news-list li { grid-template-columns: 60px minmax(0, 1fr); gap: 8px; font-size: 14px; }
   .news-list time { font-size: 12px; }
