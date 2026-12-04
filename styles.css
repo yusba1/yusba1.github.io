@@ -224,7 +224,7 @@ img, video { display: block; max-width: 100%; }
   row-gap: 5px;
 }
 .project-description { font-size: 14px; line-height: 1.5; }
-.award { color: var(--accent); font-size: 12.5px; line-height: 1.45; }
+.award { font-size: 12.5px; line-height: 1.45; }
 .project-entry .actions { grid-row: 4; margin-top: 0; }
 .education-entry { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 15px 18px; }
 .university-mark { width: 44px; height: auto; }
