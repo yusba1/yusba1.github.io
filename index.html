@@ -4,23 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Mingqiao Zhang (张茗侨), Computer Science undergraduate at Nanjing University. Currently applying for Ph.D. programs.">
+  <meta name="description" content="Mingqiao Zhang (张茗侨), Senior undergraduate in the School of Computer Science at Nanjing University. Applying for Fall 2027 Ph.D. programs.">
   <meta property="og:title" content="Mingqiao Zhang · 张茗侨">
-  <meta property="og:description" content="Computer Science undergraduate at Nanjing University. Currently applying for Ph.D. programs.">
+  <meta property="og:description" content="Senior undergraduate in the School of Computer Science at Nanjing University. Applying for Fall 2027 Ph.D. programs.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yusba1.github.io/">
   <meta property="og:image" content="https://yusba1.github.io/assets/evidence-figure.webp">
   <link rel="canonical" href="https://yusba1.github.io/">
   <title>Mingqiao Zhang · 张茗侨</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=20261203-4">
+  <link rel="stylesheet" href="styles.css?v=20261205">
+  <script src="script.js?v=20261205" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="shell" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#research">Publications</a>
+      <a href="#about" aria-current="location">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
     </nav>
@@ -28,114 +30,215 @@
 
   <main id="main" class="shell">
     <section id="about" class="profile" aria-labelledby="profile-name">
-      <img class="profile-photo" src="assets/portrait.jpg" width="571" height="800" alt="Portrait of Mingqiao Zhang" fetchpriority="high">
       <div class="profile-copy">
         <h1 id="profile-name">Mingqiao Zhang <span lang="zh-CN">张茗侨</span></h1>
-        <p>I’m an undergraduate in Computer Science at <strong>Nanjing University</strong>.<br>I’m currently applying for Ph.D. programs.</p>
-        <ul class="profile-links" aria-label="Contact and profiles">
-          <li><a href="mailto:mingqiaozhang@smail.nju.edu.cn">Email</a></li>
-          <li><a href="https://scholar.google.com/citations?user=ZgYOfK0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
-          <li><a href="https://github.com/yusba1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        </ul>
+        <p>I am a senior undergraduate in the School of Computer Science at <strong>Nanjing University</strong> (expected June 2027). I am currently applying for Fall 2027 Ph.D. programs.</p>
+        <div class="actions profile-links">
+            <a class="pill contact" href="mailto:mingqiaozhang@smail.nju.edu.cn"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
+            <a class="pill contact" href="https://scholar.google.com/citations?user=ZgYOfK0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg>Google Scholar</a>
+            <a class="pill contact" href="https://github.com/yusba1" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.06c-3.09.67-3.74-1.31-3.74-1.31-.5-1.28-1.23-1.62-1.23-1.62-1.01-.7.08-.69.08-.69 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.6 1.21 3.24.93.1-.72.39-1.21.71-1.49-2.46-.28-5.05-1.23-5.05-5.49 0-1.21.43-2.2 1.14-2.97-.12-.28-.5-1.4.11-2.93 0 0 .93-.3 3.05 1.13a10.62 10.62 0 0 1 5.54 0c2.12-1.43 3.05-1.13 3.05-1.13.61 1.53.23 2.65.11 2.93.71.77 1.14 1.76 1.14 2.97 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.02.75 2.06v3.04c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub</a>
+          <!-- <a class="pill contact" href="cv.pdf">CV</a> -->
+        </div>
+      </div>
+      <img class="profile-photo" src="assets/portrait.jpg" width="571" height="800" alt="Portrait of Mingqiao Zhang" fetchpriority="high">
+    </section>
+
+    <section id="news" class="section" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ul class="news-list">
+          <li><time datetime="2026-11">2026.11</time><p>Our paper <em>SCRec</em> was accepted to <strong>AAAI 2027</strong>.</p></li>
+          <li><time datetime="2026-10">2026.10</time><p>Released our first-author preprint <em>Rethinking Evidence Modeling (CC-MGRec)</em> on arXiv.</p></li>
+          <li><time datetime="2026-08">2026.08</time><p><em>George Interview</em> won the <strong>National First Prize</strong> in the 2026 Chinese Collegiate Computing Competition (selected as the Student Representative Team, <strong>1 / 1,152</strong>).</p></li>
+          <li><time datetime="2026-05">2026.05</time><p>Our first-author paper <em>Dual-View Self-Supervised Pre-Training for Expert Finding</em> was accepted to <strong>IJCAI-ECAI 2026</strong>.</p></li>
+          <li><time datetime="2026-02">2026.02</time><p>Released our first-author preprint <em>Benchmark Leakage Trap</em> on arXiv with open-source code.</p></li>
+      </ul>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="research">
+      <h2 id="research">Publications</h2>
+      <div class="card-list">
+        <article class="work-card publication" id="paper-expert" aria-labelledby="title-expert">
+          <div class="work-row">
+            <div class="publication-media">
+              <span class="venue-badge">IJCAI-ECAI 2026</span>
+              <img src="assets/expert-figure.webp" width="1512" height="405" alt="SSEF pre-training framework with expert and question views" loading="lazy">
+            </div>
+            <div class="card-copy publication-copy">
+              <h3 id="title-expert">Dual-View Self-Supervised Pre-Training for Expert Finding</h3>
+              <p class="authors"><strong>Mingqiao Zhang</strong>, Hongtao Liu, Yinghui Wang, Yumeng Wang, Qiyao Peng</p>
+              <p class="publication-venue">International Joint Conference on Artificial Intelligence (<strong>IJCAI-ECAI</strong>), 2026</p>
+              <div class="actions">
+                <a class="pill" href="https://ijcai.org/proceedings/2026/0359.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
+                <button class="pill bib-toggle" type="button" aria-expanded="false" aria-controls="bib-expert" hidden>BibTeX</button>
+              </div>
+            </div>
+          </div>
+          <div class="bib-panel" id="bib-expert">
+            <div class="bib-clip">
+              <div class="bib-box">
+                <button type="button" class="pill copy-button" hidden>Copy</button>
+                <pre><code>@inproceedings{zhang2026dualview,
+  author    = {Mingqiao Zhang and Hongtao Liu and Yinghui Wang and Yumeng Wang and Qiyao Peng},
+  title     = {Dual-View Self-Supervised Pre-Training for Expert Finding},
+  booktitle = {Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence},
+  year      = {2026},
+  pages     = {3232--3240},
+  doi       = {10.24963/ijcai.2026/359}
+}</code></pre>
+                <span class="copy-status" role="status"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="work-card publication" id="paper-screc" aria-labelledby="title-screc">
+          <div class="work-row">
+            <div class="publication-media">
+              <span class="venue-badge">AAAI 2027</span>
+              <img src="assets/screc-figure.webp" width="1600" height="761" alt="SCRec constructs simplicial complexes from user–item interactions and aligns local and global graph representations" loading="lazy">
+            </div>
+            <div class="card-copy publication-copy">
+              <h3 id="title-screc">SCRec: Hierarchical Simplicial Modeling for Self-Supervised Recommendation</h3>
+              <p class="authors">Yumeng Wang, Qiyao Peng, <strong>Mingqiao Zhang</strong>, Wenjun Wang, Minglai Shao</p>
+              <p class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</p>
+              <div class="actions">
+                <a class="pill" href="https://openreview.net/forum?id=9oQHJ5ZMkW" target="_blank" rel="noopener noreferrer">Paper</a>
+                <button class="pill bib-toggle" type="button" aria-expanded="false" aria-controls="bib-screc" hidden>BibTeX</button>
+              </div>
+            </div>
+          </div>
+          <div class="bib-panel" id="bib-screc">
+            <div class="bib-clip">
+              <div class="bib-box">
+                <button type="button" class="pill copy-button" hidden>Copy</button>
+                <pre><code>@inproceedings{wang2027screc,
+  author    = {Yumeng Wang and Qiyao Peng and Mingqiao Zhang and Wenjun Wang and Minglai Shao},
+  title     = {{SCRec}: Hierarchical Simplicial Modeling for Self-Supervised Recommendation},
+  booktitle = {AAAI Conference on Artificial Intelligence},
+  year      = {2027},
+  note      = {Accepted},
+  url       = {https://openreview.net/forum?id=9oQHJ5ZMkW}
+}</code></pre>
+                <span class="copy-status" role="status"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="work-card publication" id="paper-evidence" aria-labelledby="title-evidence">
+          <div class="work-row">
+            <div class="publication-media">
+              <span class="venue-badge preprint">arXiv · Preprint</span>
+              <img src="assets/evidence-figure.webp" width="1521" height="840" alt="CC-MGRec overview showing semantic evidence, context-coupled graphs, and shared-state propagation" loading="lazy">
+            </div>
+            <div class="card-copy publication-copy">
+              <h3 id="title-evidence">Rethinking Evidence Modeling: Context-Coupled Graph Learning for Multimodal Recommendation</h3>
+              <p class="authors"><strong>Mingqiao Zhang</strong>, Qiyao Peng, Yumeng Wang, Wenzhe Dong, Hongtao Liu, Jian Yang</p>
+              <p class="publication-venue">arXiv preprint 2610.15523, 2026</p>
+              <div class="actions">
+                <a class="pill" href="https://arxiv.org/pdf/2610.15523" target="_blank" rel="noopener noreferrer">Paper</a>
+                <button class="pill bib-toggle" type="button" aria-expanded="false" aria-controls="bib-evidence" hidden>BibTeX</button>
+              </div>
+            </div>
+          </div>
+          <div class="bib-panel" id="bib-evidence">
+            <div class="bib-clip">
+              <div class="bib-box">
+                <button type="button" class="pill copy-button" hidden>Copy</button>
+                <pre><code>@misc{zhang2026rethinking,
+  author        = {Mingqiao Zhang and Qiyao Peng and Yumeng Wang and Wenzhe Dong and Hongtao Liu and Jian Yang},
+  title         = {Rethinking Evidence Modeling: Context-Coupled Graph Learning for Multimodal Recommendation},
+  year          = {2026},
+  eprint        = {2610.15523},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR}
+}</code></pre>
+                <span class="copy-status" role="status"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="work-card publication" id="paper-leakage" aria-labelledby="title-leakage">
+          <div class="work-row">
+            <div class="publication-media">
+              <span class="venue-badge preprint">arXiv · Preprint</span>
+              <img src="assets/leakage-figure.webp" width="1365" height="708" alt="Experimental workflow comparing clean and contaminated LLM-based recommenders" loading="lazy">
+            </div>
+            <div class="card-copy publication-copy">
+              <h3 id="title-leakage">Benchmark Leakage Trap: Can We Trust LLM-based Recommendation?</h3>
+              <p class="authors"><strong>Mingqiao Zhang</strong>, Qiyao Peng, Yinghui Wang, Hongtao Liu, Yumeng Wang</p>
+              <p class="publication-venue">arXiv preprint 2602.13626, 2026</p>
+              <div class="actions">
+                <a class="pill" href="https://arxiv.org/pdf/2602.13626" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a class="pill" href="https://github.com/yusba1/LLMRec-Data-Leakage" target="_blank" rel="noopener noreferrer">Code</a>
+                <button class="pill bib-toggle" type="button" aria-expanded="false" aria-controls="bib-leakage" hidden>BibTeX</button>
+              </div>
+            </div>
+          </div>
+          <div class="bib-panel" id="bib-leakage">
+            <div class="bib-clip">
+              <div class="bib-box">
+                <button type="button" class="pill copy-button" hidden>Copy</button>
+                <pre><code>@misc{zhang2026benchmark,
+  author        = {Mingqiao Zhang and Qiyao Peng and Yinghui Wang and Hongtao Liu and Yumeng Wang},
+  title         = {Benchmark Leakage Trap: Can We Trust {LLM}-based Recommendation?},
+  year          = {2026},
+  eprint        = {2602.13626},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}</code></pre>
+                <span class="copy-status" role="status"></span>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="research" class="content-section research-section" aria-labelledby="research-title">
-      <div class="section-heading"><h2 id="research-title">Publications</h2></div>
-      <div class="publication-list">
-        <article class="publication" id="paper-expert">
-          <div class="publication-media">
-            <span class="venue" aria-hidden="true">IJCAI-ECAI</span>
-            <img src="assets/expert-figure.webp" width="1512" height="405" alt="SSEF pre-training framework with expert and question views" loading="lazy">
-          </div>
-          <div class="publication-copy">
-            <h3>Dual-View Self-Supervised Pre-Training for Expert Finding</h3>
-            <p class="authors"><strong>Mingqiao Zhang</strong>, Hongtao Liu, Yinghui Wang, Yumeng Wang, Qiyao Peng</p>
-            <p class="publication-venue">International Joint Conference on Artificial Intelligence (<strong>IJCAI-ECAI</strong>), 2026</p>
-            <div class="paper-links"><a href="https://ijcai.org/proceedings/2026/0359.pdf" target="_blank" rel="noopener noreferrer">[Paper]</a></div>
-          </div>
-        </article>
-        <article class="publication" id="paper-screc">
-          <div class="publication-media">
-            <span class="venue" aria-hidden="true">AAAI</span>
-            <img src="assets/screc-figure.webp" width="1600" height="761" alt="SCRec constructs simplicial complexes from user–item interactions and aligns local and global graph representations" loading="lazy">
-          </div>
-          <div class="publication-copy">
-            <h3>SCRec: Hierarchical Simplicial Modeling for Self-Supervised Recommendation</h3>
-            <p class="authors">Yumeng Wang, Qiyao Peng, <strong>Mingqiao Zhang</strong>, Wenjun Wang, Minglai Shao</p>
-            <p class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</p>
-            <div class="paper-links"><a href="https://openreview.net/forum?id=9oQHJ5ZMkW" target="_blank" rel="noopener noreferrer">[Paper]</a></div>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="card-list">
+        <article class="work-card project-entry" id="project-george">
+          <div class="work-row">
+            <div class="project-media"><video id="project-video" controls playsinline preload="none" poster="assets/george-poster.webp" aria-label="George Interview product demonstration in Chinese"><source src="assets/george-demo.mp4" type="video/mp4">Your browser does not support this video. <a href="assets/george-demo.mp4">Download the demonstration</a>.</video></div>
+            <div class="card-copy">
+              <p class="award"><strong>National First Prize</strong> · 2026 Chinese Collegiate Computing Competition (Student Representative Team, 1/1,152)</p>
+              <h3>George Interview</h3>
+              <p class="project-description">Led a five-student team to build a lightweight real-time AI digital human mock interview system, featuring a 6-stage streaming pipeline integrating WebRTC, LLM reasoning with FAISS RAG, streaming TTS, and Wav2Lip lip-sync rendering.</p>
+              <div class="actions"><a class="pill" href="https://github.com/zizi129/George-interview" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </div>
           </div>
         </article>
-        <article class="publication" id="paper-evidence">
-          <div class="publication-media">
-            <span class="venue" aria-hidden="true">arXiv</span>
-            <img src="assets/evidence-figure.webp" width="1521" height="840" alt="CC-MGRec overview showing semantic evidence, context-coupled graphs, and shared-state propagation" loading="lazy">
-          </div>
-          <div class="publication-copy">
-            <h3>Rethinking Evidence Modeling: Context-Coupled Graph Learning for Multimodal Recommendation</h3>
-            <p class="authors"><strong>Mingqiao Zhang</strong>, Qiyao Peng, Yumeng Wang, Wenzhe Dong, Hongtao Liu, Jian Yang</p>
-            <p class="publication-venue">arXiv preprint 2610.15523, 2026</p>
-            <div class="paper-links"><a href="https://arxiv.org/pdf/2610.15523" target="_blank" rel="noopener noreferrer">[Paper]</a></div>
-          </div>
-        </article>
-        <article class="publication" id="paper-leakage">
-          <div class="publication-media">
-            <span class="venue" aria-hidden="true">arXiv</span>
-            <img src="assets/leakage-figure.webp" width="1365" height="708" alt="Experimental workflow comparing clean and contaminated LLM-based recommenders" loading="lazy">
-          </div>
-          <div class="publication-copy">
-            <h3>Benchmark Leakage Trap: Can We Trust LLM-based Recommendation?</h3>
-            <p class="authors"><strong>Mingqiao Zhang</strong>, Qiyao Peng, Yinghui Wang, Hongtao Liu, Yumeng Wang</p>
-            <p class="publication-venue">arXiv preprint 2602.13626, 2026</p>
-            <div class="paper-links"><a href="https://arxiv.org/pdf/2602.13626" target="_blank" rel="noopener noreferrer">[Paper]</a><a href="https://github.com/yusba1/LLMRec-Data-Leakage" target="_blank" rel="noopener noreferrer">[Code]</a></div>
+        <article class="work-card project-entry" id="project-wukong">
+          <div class="work-row">
+            <div class="project-media"><video class="wukong-video" controls playsinline preload="none" poster="assets/wukong-poster.webp" aria-label="Wukong Guide demonstration in Chinese"><source src="assets/wukong-demo.mp4" type="video/mp4">Your browser does not support this video. <a href="assets/wukong-demo.mp4">Download the demonstration</a>.</video></div>
+            <div class="card-copy">
+              <h3>Wukong Guide</h3>
+              <p class="project-description">An offline mobile assistive application that detects and alerts visually impaired pedestrians to obstacles in real time without network dependency.</p>
+              <div class="actions"><a class="pill" href="https://github.com/noobccgg/wukonbanxing_app" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="projects" class="content-section project-section" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title">Projects</h2></div>
-      <article class="project-entry">
-        <div class="project-media">
-          <video id="project-video" controls playsinline preload="none" poster="assets/george-poster.webp" aria-label="George Interview product demonstration in Chinese"><source src="assets/george-demo.mp4" type="video/mp4">Your browser does not support this video. <a href="assets/george-demo.mp4">Download the demonstration</a>.</video>
-        </div>
-        <div class="project-copy">
-          <h3>George Interview</h3>
-          <p class="project-description">An AI-powered digital human for mock interviews.</p>
-          <p class="project-recognition">
-            <span>National First Prize, 2026 Chinese Collegiate Computing Competition</span>
-            <span>Student representative team (1/1,152)</span>
-          </p>
-          <a class="text-link" href="https://github.com/zizi129/George-interview" target="_blank" rel="noopener noreferrer">Code</a>
-        </div>
-      </article>
-      <article class="project-entry" id="project-wukong">
-        <div class="project-media">
-          <video class="wukong-video" controls playsinline preload="none" poster="assets/wukong-poster.webp" aria-label="Wukong Guide demonstration in Chinese"><source src="assets/wukong-demo.mp4" type="video/mp4">Your browser does not support this video. <a href="assets/wukong-demo.mp4">Download the demonstration</a>.</video>
-        </div>
-        <div class="project-copy">
-          <h3>Wukong Guide</h3>
-          <p class="project-description">An offline app that alerts blind pedestrians to obstacles.</p>
-          <a class="text-link" href="https://github.com/noobccgg/wukonbanxing_app" target="_blank" rel="noopener noreferrer">Code</a>
-        </div>
-      </article>
-    </section>
-
-    <section id="education" class="content-section education-section" aria-labelledby="education-title">
-      <div class="section-heading"><h2 id="education-title">Education</h2></div>
+    <section id="education" class="section" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
       <div class="education-entry">
         <img class="university-mark" src="assets/nju-emblem.jpg" width="1722" height="2160" alt="Nanjing University emblem" loading="lazy">
-        <div class="education-copy">
-          <div class="entry-heading"><h3>Nanjing University</h3><p class="entry-date">Sep. 2023 – Jun. 2027 <span>(expected)</span></p></div>
-          <p>Bachelor of Science (B.S.)</p>
-          <p class="entry-location">Nanjing, China</p>
+        <div>
+          <h3>Nanjing University</h3>
+          <p>School of Computer Science · B.S. in Computer Science</p>
+        </div>
+        <div class="education-meta">
+          <p>Sep. 2023 – Jun. 2027 (Expected)</p>
+          <p>Nanjing, China</p>
         </div>
       </div>
     </section>
 
-    <footer class="site-footer"><p>Last updated <time datetime="2026-12-04">December 4, 2026</time></p><a href="#main">Back to top</a></footer>
+    <footer class="site-footer">
+      <p>Last updated <time datetime="2026-12-05">December 5, 2026</time></p>
+      <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
   </main>
-
 </body>
 </html>
