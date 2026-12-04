@@ -215,8 +215,8 @@ img, video { display: block; max-width: 100%; }
 .university-mark { width: 44px; height: auto; }
 .education-entry p { font-size: 14px; }
 .education-meta { text-align: right; color: var(--muted); }
-.site-footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); margin-top: 32px; padding: 16px 0 24px; color: var(--muted); font-size: 13px; }
-.site-footer a:hover { text-decoration: underline; }
+.site-footer { border-top: 1px solid var(--line); margin-top: 32px; padding: 20px 12px; text-align: center; color: var(--muted); font-size: clamp(13px, 1.3vw, 15px); }
+.site-footer p > span { display: inline-block; }
 
 @media (max-width: 760px) {
   :root { --figure: 210px; }
@@ -247,7 +247,6 @@ img, video { display: block; max-width: 100%; }
   .publication-media { height: auto; aspect-ratio: 2.2; max-height: 185px; }
   .project-media video { max-height: none; }
   .education-entry { padding: 13px; }
-  .site-footer { font-size: 12px; }
 }
 @media (max-width: 380px) {
   .site-header a { font-size: 12px; }
