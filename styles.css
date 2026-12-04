@@ -160,44 +160,47 @@ img, video { display: block; max-width: 100%; }
 @media (hover: hover) {
   .work-card:hover { background: #fafbfd; }
 }
+#publications > h2 { font-size: clamp(23px, 2.5vw, 26px); margin-bottom: 3px; }
+.publication { padding-block: 15px; }
+.publication + .publication { border-top: 1px solid var(--line); }
+.publication .work-row { grid-template-columns: clamp(145px, 19%, 180px) minmax(0, 1fr); gap: 20px; padding: 0; }
 .publication-media {
   position: relative;
   display: grid;
   place-items: center;
   width: 100%;
-  height: 158px;
-  padding: 27px 5px 5px;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  background: white;
+  aspect-ratio: 1.6;
+  padding: 18px 0 0;
 }
 .publication-media img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
 .venue-badge {
   position: absolute;
-  top: 6px;
-  left: 7px;
-  padding: 2px 8px;
+  top: 0;
+  left: 0;
+  padding: 2px 7px;
   border: 1px solid var(--accent);
-  border-radius: 999px;
+  border-radius: 5px;
   background: var(--accent);
   color: white;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 650;
   line-height: 1.35;
 }
 .venue-badge.preprint { color: #526072; border-color: #dce2e9; background: #f5f7f9; }
 .card-copy { min-width: 0; }
 .card-copy h3, .education-entry h3 { font-size: 19px; font-weight: 680; letter-spacing: -.02em; line-height: 1.3; }
-.authors { margin-top: 6px; font-size: 14px; line-height: 1.5; }
-.publication-venue { margin-top: 2px; color: var(--muted); font-size: 13.5px; }
+.publication-copy h3 { font-size: 16.5px; font-weight: 650; line-height: 1.35; letter-spacing: -.01em; }
+.authors { margin-top: 5px; font-size: 13.5px; line-height: 1.45; }
+.publication-venue { margin-top: 3px; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .card-copy .actions { margin-top: 10px; }
 
-.bib-toggle::after { content: ""; width: 5px; height: 5px; margin: -2px 1px 0 2px; border: solid currentColor; border-width: 0 1.4px 1.4px 0; transform: rotate(45deg); }
-.bib-toggle[aria-expanded="true"]::after { transform: rotate(225deg); margin-top: 3px; }
+.publication-copy .actions { gap: 12px; margin-top: 5px; }
+.publication-copy .actions > * { padding: 2px 0; border: 0; background: none; color: var(--accent); font-size: 13.5px; font-weight: 400; line-height: 1.5; }
+.publication-copy .actions > :is(:hover, :focus-visible, [aria-expanded="true"]) { text-decoration: underline; text-underline-offset: .18em; }
 .bib-panel { display: grid; grid-template-rows: 1fr; }
 .bib-panel[inert] { grid-template-rows: 0fr; }
 .bib-clip { min-height: 0; overflow: hidden; }
-.bib-box { position: relative; margin: 0 16px 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 7px; background: var(--wash); }
+.bib-box { position: relative; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 7px; background: var(--wash); }
 .bib-box pre { white-space: pre-wrap; overflow-wrap: anywhere; color: #293a52; font: 12.5px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; }
 .bib-box code { font: inherit; }
 .copy-button { float: right; margin: 0 0 6px 10px; }
@@ -221,7 +224,6 @@ img, video { display: block; max-width: 100%; }
 @media (max-width: 760px) {
   :root { --figure: 210px; }
   .work-row { gap: 15px; padding: 14px; }
-  .publication-media { height: 144px; }
   .education-entry { grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; }
   .university-mark { grid-row: span 2; }
   .education-meta { grid-column: 2; text-align: left; }
@@ -244,7 +246,8 @@ img, video { display: block; max-width: 100%; }
   .news-list li { grid-template-columns: minmax(0, 1fr); row-gap: 5px; padding: 15px 0 15px 22px; font-size: 15px; }
   .news-list time { font-size: 12px; }
   .work-row { grid-template-columns: 1fr; gap: 12px; }
-  .publication-media { height: auto; aspect-ratio: 2.2; max-height: 185px; }
+  .publication .work-row { grid-template-columns: 1fr; gap: 10px; }
+  .publication-media { max-width: 235px; aspect-ratio: 1.85; }
   .project-media video { max-height: none; }
   .education-entry { padding: 13px; }
 }
