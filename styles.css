@@ -213,10 +213,19 @@ img, video { display: block; max-width: 100%; }
   .bib-panel { transition: grid-template-rows .2s ease; }
   .pill, .work-card { transition: background-color .15s, border-color .15s; }
 }
+#projects .card-list { grid-auto-rows: 1fr; }
+.project-entry { display: grid; }
 .project-media { width: 100%; max-width: 420px; }
-.project-media video { width: 100%; height: auto; max-height: 180px; border: 1px solid var(--line); border-radius: 7px; background: var(--wash); box-shadow: 0 2px 7px #24314712; }
-.award { width: fit-content; margin-bottom: 7px; padding: 3px 9px; border-radius: 7px; color: var(--accent); background: var(--accent-wash); font-size: 12px; line-height: 1.4; text-wrap: balance; }
-.project-description { margin-top: 6px; font-size: 14px; line-height: 1.5; }
+.project-media video { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border: 1px solid var(--line); border-radius: 7px; background: var(--wash); box-shadow: 0 2px 7px #24314712; }
+.project-entry .card-copy {
+  align-self: stretch;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  row-gap: 5px;
+}
+.project-description { font-size: 14px; line-height: 1.5; }
+.award { color: var(--accent); font-size: 12.5px; line-height: 1.45; }
+.project-entry .actions { grid-row: 4; margin-top: 0; }
 .education-entry { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 15px 18px; }
 .university-mark { width: 44px; height: auto; }
 .education-entry p { font-size: 14px; }
@@ -252,7 +261,7 @@ img, video { display: block; max-width: 100%; }
   .work-row { grid-template-columns: 1fr; gap: 12px; }
   .publication .work-row { grid-template-columns: 1fr; gap: 10px; }
   .publication-media { max-width: 235px; aspect-ratio: 1.85; }
-  .project-media video { max-height: none; }
+  .project-entry .work-row { grid-template-rows: auto 1fr; }
   .education-entry { padding: 13px; }
 }
 @media (max-width: 380px) {
